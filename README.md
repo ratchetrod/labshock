@@ -15,7 +15,10 @@
 </p>
 
 <br><br>
-## 🟨 Labshock - Your ICS Security Lab without Cost & Complexity
+
+> **Fork Note**: This is a reference copy of [Labshock](https://github.com/zakharb/labshock) by Zakhar Bernhardt. The open-source components from this project (OpenPLC, FUXA/ScadaBR) have been rebuilt into [OT Labs](https://github.com/ratchetrod/OT-Labs), an open-source OT/ICS cyber range that integrates with the [CyberLearn LMS](https://github.com/ratchetrod/LMS). OT Labs replaces the proprietary components (Network Swiftness, Tidal Collector, Pentest Fury) with open-source alternatives (Zeek, Suricata, standard Kali tools).
+
+## Labshock - Your ICS Security Lab without Cost & Complexity
 
 [Labshock](https://labshock.github.io/) lets you build and test ICS security labs - without expensive hardware.
 
